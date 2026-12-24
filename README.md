@@ -8,7 +8,7 @@
 
 | Script | Target | Crack summary / 크랙 요약 | Docs |
 |---|---|---|---|
-| _(none yet / 아직 없음)_ | — | — | — |
+| [`FTAP-cracked.luau`](FTAP-cracked.luau) | Fling Things and People (FTAP hub, place `6961824067`) | Key gate bypass loader + premium/super-premium unlock (10 toggles), verified in Real · 키 게이트 우회 로더 + 프리미엄·슈퍼 프리미엄 10종 해제 (0xKun1) | [docs/FTAP-cracked.md](docs/FTAP-cracked.md) |
 
 ## Load / 불러오기
 

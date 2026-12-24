@@ -8,7 +8,7 @@
 
 | Script | Target | Crack summary / 크랙 요약 | Docs |
 |---|---|---|---|
-| [`FTAP-cracked.luau`](FTAP-cracked.luau) | Fling Things and People (FTAP hub, place `6961824067`) | Key gate bypass loader + premium/super-premium unlock (10 toggles), verified in Real · 키 게이트 우회 로더 + 프리미엄·슈퍼 프리미엄 10종 해제 (0xKun1) | [docs/FTAP-cracked.md](docs/FTAP-cracked.md) |
+| [`Bliz_T-HUB-cracked.luau`](Bliz_T-HUB-cracked.luau) | Fling Things and People — Bliz_T HUB (in-game `Bliz_T HUB FTAP`, place `6961824067`) | Key gate bypass loader + premium/super-premium unlock (10 toggles), verified in Real · 키 게이트 우회 로더 + 프리미엄·슈퍼 프리미엄 10종 해제 (0xKun1) | [docs/Bliz_T-HUB-cracked.md](docs/Bliz_T-HUB-cracked.md) |
 
 ## Load / 불러오기
 

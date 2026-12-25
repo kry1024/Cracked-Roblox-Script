@@ -9,6 +9,7 @@
 | Script | Target | Crack summary / 크랙 요약 | Docs |
 |---|---|---|---|
 | [`Bliz_T-HUB-cracked.luau`](Bliz_T-HUB-cracked.luau) | Fling Things and People — Bliz_T HUB (in-game `Bliz_T HUB FTAP`, place `6961824067`) | Key gate bypass loader + premium/super-premium unlock (10 toggles), verified in Real · 키 게이트 우회 로더 + 프리미엄·슈퍼 프리미엄 10종 해제 (0xKun1) | [docs/Bliz_T-HUB-cracked.md](docs/Bliz_T-HUB-cracked.md) |
+| [`RUAJAD-HUB-cracked.luau`](RUAJAD-HUB-cracked.luau) | Creatures of Sonaria — DUAJAD-HUB (cretures_snr, place `5233782396`) | Key system/gateway removed: embedded key verify at runtime + decrypted Luraph v15 body (1.9MB), verified in Real · 키 시스템·게이트웨이 제거: 실행 시 내장 키 verify + 복호화 Luraph v15 본문 (0xKun1) | [docs/RUAJAD-HUB-cracked.md](docs/RUAJAD-HUB-cracked.md) |
 
 ## Load / 불러오기
 
